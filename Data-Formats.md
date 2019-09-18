@@ -3,3 +3,5 @@ This page provides links to various predefined data formats used in Community De
 [EDGELIST](EDGELIST-format)
 
 [COMMUNITYDETECTRESULT](COMMUNITYDETECTRESULT-format)
+
+[CX](https://home.ndexbio.org/data-model/)
