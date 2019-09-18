@@ -3,4 +3,4 @@ Welcome to the communitydetection-rest-server wiki!
 
 # Data formats
 
-[EDGELIST format](EDGELIST-format)
+For details on data formats see: [Data formats](Data-formats)
