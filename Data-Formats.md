@@ -7,3 +7,5 @@ This page provides links to various predefined data formats used in Community De
 [EDGELIST](EDGELIST-format)
 
 [GENELIST](GENELIST-format)
+
+[MAPPEDTERMJSON](MAPPEDTERMJSON-format)
