@@ -55,7 +55,7 @@ An example [JSON](http://www.json.org/) payload of this data sent to the service
 }
 ```
 
-An example [JSON](http://www.json.org/) payload of this data sent to the service:
+An example [JSON](http://www.json.org/) result of this data:
 
 ```Json
 {
