@@ -1,0 +1,59 @@
+The **MAPPEDTERMJSON** format is a [JSON](https://json.org/) formatted text containing a mapping of a [GENELIST](GENELIST-format) to a Term. 
+
+Format:
+
+```Text
+{"name":"<TERM NAME>",
+ "source":"<SOURCE, IF ANY, WHERE TERM NAME WAS OBTAINED>",
+ "p_value":<PVALUE>,
+ "description":"<DESCRIPTION, IF ANY, FOR TERM>",
+ "intersections":["<LIST OF GENES USED TO GET TERM>"]}
+```
+
+Example:
+
+```Json
+{
+ "name":"beta-mannosidosis",
+ "source":"Jensen_DISEASES",
+ "p_value":1.0,
+ "description":"",
+ "intersections":["BCL2"]
+}
+```
+
+An example [JSON](https://json.org/) payload of this data sent to the service:
+
+```Json
+{
+  "algorithm": "somealgo",
+  "data": {
+           "name":"beta-mannosidosis",
+           "source":"Jensen_DISEASES",
+           "p_value":1.0,
+           "description":"",
+           "intersections":["BCL2"]
+          }
+}
+
+```
+
+An example [JSON](https://json.org/) result of this data:
+
+```Json
+{
+  "id":"f0dd918a-0a8e-4cc4-8c8e-d80b66f0feed",
+  "status":"complete",
+  "message":null,
+  "progress":100,
+  "wallTime":1365,
+  "startTime":1568828290081,
+  "result": {
+             "name":"beta-mannosidosis",
+             "source":"Jensen_DISEASES",
+             "p_value":1.0,
+             "description":"",
+             "intersections":["BCL2"]
+            }
+}
+```
