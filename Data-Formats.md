@@ -4,4 +4,4 @@ This page provides links to various predefined data formats used in Community De
 
 [COMMUNITYDETECTRESULT](COMMUNITYDETECTRESULT-format)
 
-[CX](https://home.ndexbio.org/data-model/)
+[CX](CX-format)
