@@ -11,7 +11,7 @@ Example:
 ```
 
 
-An example json payload of this data to the service:
+An example [JSON](http://www.json.org/) payload of this data sent to the service:
 
 ```Bash
 {
@@ -20,7 +20,7 @@ An example json payload of this data to the service:
 }
 ```
 
-An example json result of this data:
+An example [JSON](http://www.json.org/) result of this data:
 
 ```Bash
 {
