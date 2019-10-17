@@ -1,4 +1,8 @@
-The **[CX](https://home.ndexbio.org/data-model/)** format is a JSON format used by [NDEx](https://ndexbio.org) as an exchange format. 
+The **[CX](https://home.ndexbio.org/data-model/)** format is a [JSON](http://www.json.org/) format used by [NDEx](https://ndexbio.org) as an exchange format. 
+
+**[Full documentation on CX format can be found here](https://home.ndexbio.org/data-model/)**
+
+The **[CX](https://home.ndexbio.org/data-model/)** format follows this structure:
 
 ```Text
 [
@@ -9,6 +13,8 @@ The **[CX](https://home.ndexbio.org/data-model/)** format is a JSON format used 
 <status aspect>
 ]
 ```
+
+**[Full documentation on CX format can be found here](https://home.ndexbio.org/data-model/)**
 
 Example of CX of a network with single node:
 
@@ -26,4 +32,25 @@ Example of CX of a network with single node:
              "r": "node1"}]},
  {"status": [{"error": "", "success": true}]}
 ]
+```
+
+An example [JSON](http://www.json.org/) payload of this data sent to the service:
+
+```Json
+{
+  "algorithm" : "somealgo",
+  "data" : [
+            {"numberVerification": [{"longNumber": 281474976710655}]},
+            {"metaData": [{"name": "nodes",
+                           "elementCount": 1,
+                           "idCounter": 1,
+                           "version": "1.0",
+                           "consistencyGroup": 1,
+                           "properties": []}]},
+            {"nodes": [{"@id": 0,
+                        "n": "node1",
+                        "r": "node1"}]},
+            {"status": [{"error": "", "success": true}]}
+           ]
+}
 ```
