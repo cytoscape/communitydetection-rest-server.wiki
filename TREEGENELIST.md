@@ -51,6 +51,15 @@ An example [JSON](https://json.org/) result of this data:
   "progress":100,
   "wallTime":1365,
   "startTime":1568828290081,
-  "result":"APAF1,BCL2,BID,BIRC2,BIRC3"
+  "result":[ {
+             "id": 1, 
+             "parentId": 0,
+             "geneList": [ "APAF1","BLC2","BIRC2","BIRC3"]
+            },{
+             "id": 2, 
+             "parentId": 0,
+             "geneList": [ "AKT1","TP53"]
+           }
+          ]
 }
 ```
