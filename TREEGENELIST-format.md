@@ -1,9 +1,9 @@
 The **TREEGENELIST** format is in the following JSON format:
 
 ```Text
-[ {"id": 1, 
-   "parentId": 0,
-   "geneList": [ "GENE1","GENE2","GENE3","GENE4"]
+[ {"id": <ID OF NODE>, 
+   "parentId": <ID OF PARENT NODE>,
+   "geneList": [ "<GENE 1 NAME>","<GENE 2 NAME>"]
   },...
 ]
 ```
@@ -27,7 +27,7 @@ An example [JSON](https://json.org/) payload of this data sent to the service:
 
 ```Json
 {
-  "algorithm": "cdenrichrgenestoterm",
+  "algorithm": "somealgo",
   "data": [ {
              "id": 1, 
              "parentId": 0,
