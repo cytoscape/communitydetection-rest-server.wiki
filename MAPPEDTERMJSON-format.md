@@ -1,5 +1,6 @@
 The **MAPPEDTERMJSON** format is a [JSON](https://json.org/) formatted text containing a mapping of a [GENELIST](GENELIST-format) to a Term. 
 
+
 **NOTE:** **term_size** may not exist everywhere yet.
 
 Format:
