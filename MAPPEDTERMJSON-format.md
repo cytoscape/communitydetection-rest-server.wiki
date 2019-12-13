@@ -7,6 +7,7 @@ Format:
  "source":"<SOURCE, IF ANY, WHERE TERM NAME WAS OBTAINED>",
  "p_value":<PVALUE>,
  "description":"<DESCRIPTION, IF ANY, FOR TERM>",
+ "term_size":<NUMBER OF GENES ASSOCIATED WITH TERM>,
  "intersections":["<LIST OF GENES USED TO GET TERM>"]}
 ```
 
@@ -18,6 +19,7 @@ Example:
  "source":"Jensen_DISEASES",
  "p_value":1.0,
  "description":"",
+ "term_size": 4,
  "intersections":["BCL2"]
 }
 ```
@@ -32,6 +34,7 @@ An example [JSON](https://json.org/) payload of this data sent to the service:
            "source":"Jensen_DISEASES",
            "p_value":1.0,
            "description":"",
+           "term_size": 3,
            "intersections":["BCL2"]
           }
 }
@@ -53,6 +56,7 @@ An example [JSON](https://json.org/) result of this data:
              "source":"Jensen_DISEASES",
              "p_value":1.0,
              "description":"",
+             "term_size": 6,
              "intersections":["BCL2"]
             }
 }
