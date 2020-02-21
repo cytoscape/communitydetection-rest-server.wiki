@@ -2,6 +2,7 @@ The **MAPPEDTERMJSON** format is a [JSON](https://json.org/) formatted text cont
 
 
 **NOTE:** **term_size** may not exist everywhere yet.
+**NOTE:** **jaccard** may not exist everywhere yet.
 
 Format:
 
@@ -9,6 +10,7 @@ Format:
 {"name":"<TERM NAME>",
  "source":"<SOURCE, IF ANY, WHERE TERM NAME WAS OBTAINED>",
  "p_value":<PVALUE>,
+ "jaccard":<JACCARD OR OVERLAP FOR TERM>,
  "description":"<DESCRIPTION, IF ANY, FOR TERM>",
  "term_size":<NUMBER OF GENES ASSOCIATED WITH TERM>,
  "intersections":["<LIST OF GENES USED TO GET TERM>"]}
@@ -18,12 +20,13 @@ Example:
 
 ```Json
 {
- "name":"beta-mannosidosis",
- "source":"Jensen_DISEASES",
- "p_value":1.0,
- "description":"",
+ "name": "beta-mannosidosis",
+ "source": "Jensen_DISEASES",
+ "p_value": 1.0,
+ "jaccard": 0.5,
+ "description": "",
  "term_size": 4,
- "intersections":["BCL2"]
+ "intersections": ["BCL2"]
 }
 ```
 
@@ -33,12 +36,13 @@ An example [JSON](https://json.org/) payload of this data sent to the service:
 {
   "algorithm": "somealgo",
   "data": {
-           "name":"beta-mannosidosis",
-           "source":"Jensen_DISEASES",
-           "p_value":1.0,
-           "description":"",
+           "name": "beta-mannosidosis",
+           "source": "Jensen_DISEASES",
+           "p_value": 1.0,
+           "jaccard": 0.1,
+           "description": "",
            "term_size": 3,
-           "intersections":["BCL2"]
+           "intersections": ["BCL2"]
           }
 }
 
@@ -55,12 +59,13 @@ An example [JSON](https://json.org/) result of this data:
   "wallTime":1365,
   "startTime":1568828290081,
   "result": {
-             "name":"beta-mannosidosis",
-             "source":"Jensen_DISEASES",
-             "p_value":1.0,
-             "description":"",
+             "name": "beta-mannosidosis",
+             "source": "Jensen_DISEASES",
+             "p_value": 1.0,
+             "jaccard": 0.2,
+             "description": "",
              "term_size": 6,
-             "intersections":["BCL2"]
+             "intersections": ["BCL2"]
             }
 }
 ```
