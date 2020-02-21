@@ -8,7 +8,8 @@ Format:
 
 ```Text
 {"name":"<TERM NAME>",
- "source":"<SOURCE, IF ANY, WHERE TERM NAME WAS OBTAINED>",
+ "source": "<IS THE CODE FOR THE DATASOURCE>",
+ "native": "<IS THE ID FOR THE ENRICHED TERM/FUNCTIONAL CATEGORY IN ITS NATIVE NAMESPACE>",        
  "p_value":<PVALUE>,
  "jaccard":<JACCARD OR OVERLAP FOR TERM>,
  "description":"<DESCRIPTION, IF ANY, FOR TERM>",
@@ -22,6 +23,7 @@ Example:
 {
  "name": "beta-mannosidosis",
  "source": "Jensen_DISEASES",
+ "native": "GO:12345",
  "p_value": 1.0,
  "jaccard": 0.5,
  "description": "",
@@ -38,6 +40,7 @@ An example [JSON](https://json.org/) payload of this data sent to the service:
   "data": {
            "name": "beta-mannosidosis",
            "source": "Jensen_DISEASES",
+           "native": "GO:12345",
            "p_value": 1.0,
            "jaccard": 0.1,
            "description": "",
@@ -61,6 +64,7 @@ An example [JSON](https://json.org/) result of this data:
   "result": {
              "name": "beta-mannosidosis",
              "source": "Jensen_DISEASES",
+             "native": "GO:12345",
              "p_value": 1.0,
              "jaccard": 0.2,
              "description": "",
