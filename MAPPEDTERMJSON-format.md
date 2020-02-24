@@ -8,7 +8,7 @@ Format:
 
 ```Text
 {"name":"<TERM NAME>",
- "sourceDatabase": "<IS THE NAME OF THE DATASOURCE>",
+ "source": "<IS THE NAME OF THE DATASOURCE>",
  "sourceTermId": "<IS THE ID FOR THE ENRICHED TERM/FUNCTIONAL CATEGORY IN ITS NATIVE NAMESPACE>",        
  "p_value":<PVALUE>,
  "jaccard":<JACCARD OR OVERLAP FOR TERM>,
@@ -22,7 +22,7 @@ Example:
 ```Json
 {
  "name": "beta-mannosidosis",
- "sourceDatabase": "Jensen_DISEASES",
+ "source": "Jensen_DISEASES",
  "sourceTermId": "GO:12345",
  "p_value": 1.0,
  "jaccard": 0.5,
@@ -39,7 +39,7 @@ An example [JSON](https://json.org/) payload of this data sent to the service:
   "algorithm": "somealgo",
   "data": {
            "name": "beta-mannosidosis",
-           "sourceDatabase": "Jensen_DISEASES",
+           "source": "Jensen_DISEASES",
            "sourceTermId": "GO:12345",
            "p_value": 1.0,
            "jaccard": 0.1,
@@ -63,7 +63,7 @@ An example [JSON](https://json.org/) result of this data:
   "startTime":1568828290081,
   "result": {
              "name": "beta-mannosidosis",
-             "sourceDatabase": "Jensen_DISEASES",
+             "source": "Jensen_DISEASES",
              "sourceTermId": "GO:12345",
              "p_value": 1.0,
              "jaccard": 0.2,
