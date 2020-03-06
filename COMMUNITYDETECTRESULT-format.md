@@ -34,7 +34,9 @@ An example [JSON](http://www.json.org/) result of this data:
 }
 ```
 
-### Breakdown of result
+### Breakdown of result data
+
+This section describes the data in the **result** output above.
 
 ```Bash
 SOURCE,TARGET,NODETYPE
@@ -44,7 +46,13 @@ SOURCE,TARGET,NODETYPE
 * **TARGET** ID of a node and matches the id from input [EDGELIST](EDGELIST-format)
 * **NODETYPE** Describes how **SOURCE** and **TARGET** relate
   * **X-Y** The first value **X** corresponds to **SOURCE** and **Y** corresponds to **TARGET**
-  * `c` means the node is a community (aka a cluster)
+  * `c` means the node is a community (aka a cluster). If `c` is in **Y** it means that the **TARGET** node is a child community of **SOURCE**
   * `m` means the node is a member and is only ever set in **Y** and should be read as the **TARGET** is a member of **SOURCE**
 
+**For example:**
 
+```Bash
+6,4,c-c;4,3,c-m
+```
+
+The above **result** says there are two communities `node 6 and node 4` and that `node 4` is a child community of `node 6` and that `node 3` is a member of `node 4` community.
