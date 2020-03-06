@@ -40,7 +40,7 @@ An example [JSON](http://www.json.org/) result of this data:
 SOURCE,TARGET,NODETYPE
 ```
 
-* **SOURCE** ID of a node and matches the id from input EDGELIST
+* **SOURCE** ID of a node and matches the id from input [EDGELIST](EDGELIST-format)
 * **TARGET** ID of a node and matches the id from input EDGELIST
 * **NODETYPE** Describes how **SOURCE** and **TARGET** relate
   * **X-Y** The first value **X** corresponds to **SOURCE** and **Y** corresponds to **TARGET**
