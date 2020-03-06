@@ -59,5 +59,5 @@ The above **result** says there are two communities `node 6 and node 4` and that
 
 Graph of example above:
 
-![Graph of example community above](wiki/images/simplecommunity.png)
+![Graph of example community above](images/simplecommunity.png)
 
