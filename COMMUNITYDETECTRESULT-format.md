@@ -34,7 +34,7 @@ An example [JSON](http://www.json.org/) result of this data:
 }
 ```
 
-### Breakdown of result data
+## Breakdown of result data
 
 This section describes the data in the **result** output above.
 
