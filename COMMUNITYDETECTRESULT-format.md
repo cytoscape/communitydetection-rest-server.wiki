@@ -39,11 +39,12 @@ An example [JSON](http://www.json.org/) result of this data:
 ```Bash
 SOURCE,TARGET,NODETYPE
 ```
+
 * **SOURCE** ID of a node and matches the id from input EDGELIST
 * **TARGET** ID of a node and matches the id from input EDGELIST
 * **NODETYPE** Describes how **SOURCE** and **TARGET** relate
   * **X-Y** The first value **X** corresponds to **SOURCE** and **Y** corresponds to **TARGET**
-  * `c` means the node is a community
+  * `c` means the node is a community (aka a cluster)
   * `m` means the node is a member and is only ever set in **Y** and should be read as the **TARGET** is a member of **SOURCE**
 
 
