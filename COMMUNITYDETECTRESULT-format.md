@@ -1,4 +1,4 @@
-The **COMMUNITYDETECTRESULT** format is an output format that is a simple comma and semi-colon delimited format as follows:
+The **COMMUNITYDETECTRESULT** format is an output format that is a simple comma and semi-colon delimited format as follows: 
 
 ```Bash
 SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...
