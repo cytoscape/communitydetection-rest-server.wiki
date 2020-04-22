@@ -1,15 +1,13 @@
-The **COMMUNITYDETECTRESULTV2** format is an output format that is a simple comma and semi-colon delimited format as follows: 
+The **COMMUNITYDETECTRESULT** format is an output format that is a simple comma and semi-colon delimited format as follows: 
 
 ```Bash
-SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...\n \
-NODECOLUMNS,COL1===COL1TYPE,COL2===COL2TYPE;SOURCE1,COL1VAL,COL2VAL; \
-SOURCE2,COL1VAL,COL2VAL...\n
+SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...\n
 ```
 
 Example:
 
 ```Bash
-6,5,c-c;5,4,c-m;\nNODECOLUMNS,Rank===Integer,PValue===Double;6,1,0.3;5,2,0.003\n
+6,5,c-c;5,4,c-m;\n
 ```
 
 
@@ -18,7 +16,7 @@ An example [JSON](http://www.json.org/) payload of this data sent to the service
 ```Bash
 {
   "algorithm": "louvain",
-  "data": "6,5,c-c;5,4,c-m;\nNODECOLUMNS,Rank===Integer,PValue===Double;6,1,0.3;5,2,0.003\n"
+  "data": "6,5,c-c;5,4,c-m;\n"
 }
 ```
 
@@ -32,7 +30,7 @@ An example [JSON](http://www.json.org/) result of this data:
   "progress":100,
   "wallTime":1365,
   "startTime":1568828290081,
-  "result":"6,5,c-c;5,4,c-m;\nNODECOLUMNS,Rank===Integer,PValue===Double;6,1,0.3;5,2,0.003\n"
+  "result":"6,5,c-c;5,4,c-m;\n"
 }
 ```
 
@@ -41,7 +39,7 @@ An example [JSON](http://www.json.org/) result of this data:
 This section describes the data in the **result** output above.
 
 ```Bash
-SOURCE,TARGET,NODETYPE;...\nNODECOLUMNS,COL===COLTYPE;SOURCE,COLVAL;...\n
+SOURCE,TARGET,NODETYPE;\n
 ```
 
 * **SOURCE** ID of a node and matches the id from input [EDGELIST](EDGELIST-format)
@@ -54,7 +52,7 @@ SOURCE,TARGET,NODETYPE;...\nNODECOLUMNS,COL===COLTYPE;SOURCE,COLVAL;...\n
 **For example:**
 
 ```Bash
-6,4,c-c;4,3,c-m\nNODECOLUMNS,Rank===Integer,PValue===Double;6,1,0.3;5,2,0.003\n
+6,4,c-c;4,3,c-m\n
 ```
 
 The above **result** says there are two communities `node 6 and node 4` and that `node 4` is a child community of `node 6` and that `node 3` is a member of `node 4` community.
