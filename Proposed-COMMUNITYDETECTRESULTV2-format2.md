@@ -1,4 +1,4 @@
-The **COMMUNITYDETECTRESULTV2** format is a JSON output format that puts the original COMMUNITYDETECTRESULT format into a string pointed to by the key: ``communityDetectionResult`` and includes another JSON document that is a CX2.0 fragment named ``nodeAttributesAsCX2`` that holds additional attributes to annotate the nodes of the cluster.
+The **COMMUNITYDETECTRESULTV2** format is a JSON output format that puts the original [COMMUNITYDETECTRESULT](COMMUNITYDETECTRESULTV-format) format into a string pointed to by the key: ``communityDetectionResult`` and includes another JSON document that is a CX2.0 fragment named ``nodeAttributesAsCX2`` that holds additional attributes to annotate the nodes of the cluster.
 
 ```Bash
 { 
