@@ -1,9 +1,13 @@
 The **COMMUNITYDETECTRESULTV2** format is an output format that is a simple comma and semi-colon delimited format as follows: 
 
 ```Bash
-SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...\n \
-NODECOLUMNS,COL1===COL1TYPE,COL2===COL2TYPE;SOURCE1,COL1VAL,COL2VAL; \
-SOURCE2,COL1VAL,COL2VAL...\n
+{ 
+  "communityDetectionResult": "SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...",
+  "nodeAttributesAsCX2": {
+                          "attributeDeclarations": {},
+                          "nodes": [],
+  }
+}
 ```
 
 Example:
