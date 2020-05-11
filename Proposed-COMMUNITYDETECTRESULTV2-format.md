@@ -44,7 +44,7 @@ An example [JSON](http://www.json.org/) result of this data:
 This section describes the data in the **result** output above.
 
 ```Bash
-SOURCE,TARGET,NODETYPE;...\nNODECOLUMNS,COL===COLTYPE;SOURCE,COLVAL;...\n
+TODO
 ```
 
 * **SOURCE** ID of a node and matches the id from input [EDGELIST](EDGELIST-format)
