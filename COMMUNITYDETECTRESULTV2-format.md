@@ -37,27 +37,8 @@ An example [JSON](http://www.json.org/) result of this data:
   "startTime":1568828290081,
   "result": { 
              "communityDetectionResult": "5,1,c-m;5,2,c-m;5,3,c-m;5,4,c-m;",
-             "nodeAttributesAsCX2": {
-                                     "attributeDeclarations": [
-                                                               {
-                                                                "nodes": { 
-                                                                          "HiDeF_persistence": { 
-                                                                                                "d": "integer",
-                                                                                                "a": "p1",
-                                                                                                "v": 0
-                                                                                                }
-                                                                         }
-                                                               }
-                                                              ],
-                                      "nodes": [
-                                                {
-                                                  "id": 5,
-                                                  "v": { "p1": 0}
-                                                }
-                                               ]
-                                    }
-            }
-}
+             "nodeAttributesAsCX2": {"attributeDeclarations": [{"nodes": { "HiDeF_persistence": { "d": "integer", "a": "p1", "v": 0}}}],
+             "nodes": [{"id": 5,"v": { "p1": 0}}]}}
 }
 ```
 
