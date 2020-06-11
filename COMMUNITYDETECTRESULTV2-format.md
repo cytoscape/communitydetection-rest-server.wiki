@@ -36,10 +36,26 @@ An example [JSON](http://www.json.org/) result of this data:
   "wallTime":1365,
   "startTime":1568828290081,
   "result": { 
-             "communityDetectionResult": "SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...",
+             "communityDetectionResult": "5,1,c-m;5,2,c-m;5,3,c-m;5,4,c-m;",
              "nodeAttributesAsCX2": {
-                          "attributeDeclarations": {},
-                          "nodes": [],
+                                     "attributeDeclarations": [
+                                                               {
+                                                                "nodes": { 
+                                                                          "HiDeF_persistence": { 
+                                                                                                "d": "integer",
+                                                                                                "a": "p1",
+                                                                                                "v": 0
+                                                                                                }
+                                                                         }
+                                                               }
+                                                              ],
+                                      "nodes": [
+                                                {
+                                                  "id": 5,
+                                                  "v": { "p1": 0}
+                                                }
+                                               ]
+                                    }
             }
 }
 }
