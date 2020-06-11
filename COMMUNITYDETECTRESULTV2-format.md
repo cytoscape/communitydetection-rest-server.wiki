@@ -35,7 +35,13 @@ An example [JSON](http://www.json.org/) result of this data:
   "progress":100,
   "wallTime":1365,
   "startTime":1568828290081,
-  "result": TODO 
+  "result": { 
+             "communityDetectionResult": "SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...",
+             "nodeAttributesAsCX2": {
+                          "attributeDeclarations": {},
+                          "nodes": [],
+            }
+}
 }
 ```
 
