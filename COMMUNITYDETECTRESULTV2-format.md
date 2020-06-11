@@ -35,7 +35,7 @@ An example [JSON](http://www.json.org/) result of this data:
   "progress":100,
   "wallTime":1365,
   "startTime":1568828290081,
-  "result": TODO "6,5,c-c;5,4,c-m;\nNODECOLUMNS,Rank===Integer,PValue===Double;6,1,0.3;5,2,0.003\n"
+  "result": TODO 
 }
 ```
 
