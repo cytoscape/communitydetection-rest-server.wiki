@@ -6,7 +6,9 @@ Running Community Detection REST Service locally
 
 The following steps cover running the Community Detection REST Service locally.
 
-**NOTE:** The instructions below should work on MacOS and Linux, but have not been tested on Windows
+**DISCLAIMER:** 
+
+The instructions below should work on MacOS and Linux, but have not been tested on Windows. The instructions below used version `0.7.1` of the Community Detection REST Service. These instructions may contain errors and omissions. Please follow at your own risk.
 
 ### Step 1 Install required software
 
@@ -32,15 +34,13 @@ cd communitydetection
 
 The Community Detection REST Service Application can be obtained in one of two ways:
 
- 1. From Releases link on this repository, download the the Community Detection REST Service Application jar file
+ 1. From [Releases link on this repository](https://github.com/cytoscape/communitydetection-rest-server/releases_, download the the Community Detection REST Service Application jar file. The file is named in this format: `communitydetection-rest-<VERSION>-jar-with-dependencies.jar`
     to the `communitydetection` directory created in Step 1.
 
 **OR**
 
  2. To build follow [these instructions](https://github.com/cytoscape/communitydetection-rest-server#building-community-detection-rest-service)
     and the jar file it will be located under the `target/` directory upon successful build
-
-**NOTE:** The Community Detection REST Service Application jar file is named in this format: `communitydetection-rest-<VERSION>-jar-with-dependencies.jar`
 
 Copy the `communitydetection-rest-<VERSION>-jar-with-dependencies.jar` to the `communitydetection` directory.
 
