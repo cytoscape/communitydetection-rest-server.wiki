@@ -6,7 +6,7 @@ Running Community Detection REST Service locally
 
 The following steps cover running the Community Detection REST Service locally.
 
-**DISCLAIMER:** 
+DISCLAIMER: 
 
 The instructions below should work on MacOS and Linux, but have not been tested on Windows. The instructions below used version `0.7.1` of the Community Detection REST Service. These instructions may contain errors and omissions. Please follow at your own risk.
 
