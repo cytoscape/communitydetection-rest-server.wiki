@@ -41,9 +41,9 @@ The Community Detection REST Service Application can be obtained in one of two w
  2. To build follow [these instructions](https://github.com/cytoscape/communitydetection-rest-server#building-community-detection-rest-service)
     and the jar file it will be located under the `target/` directory upon successful build
 
-**Be** sure to copy the downloaded or built `communitydetection-rest-<VERSION>-jar-with-dependencies.jar` file to the `communitydetection` directory.
+Copy the downloaded or built `communitydetection-rest-<VERSION>-jar-with-dependencies.jar` file to the `communitydetection` directory.
 
-### Step 3 Create main configuration file
+### Step 4 Create main configuration file
 
 This step creates a template configuration file used by the Community Detection REST Service. 
 An example `communitydetection.conf` file can be found [here](https://github.com/cytoscape/communitydetection-rest-server/blob/master/systemdservice/communitydetection.conf)
@@ -55,7 +55,7 @@ java -jar communitydetection-rest-0.7.1-jar-with-dependencies.jar --mode example
 
 **NOTE:** Be sure to replace `/tmp` with absolute path (ie /home/foo/communitydetection) to `logs` and `tasks` in `communitydetection.conf` file
 
-### Step 4 Obtain the algorithms configuration file
+### Step 5 Obtain the algorithms configuration file
 
 The algorithms configuration file denotes what algorithms 
 are accessible by the Community Detection REST Service.
@@ -65,7 +65,7 @@ saving it to the same directory where `communitydetection.conf` file resides.
 Be sure the file name remains `communitydetectionalgorithms.json`
 
 
-### Step 5 Run the service
+### Step 6 Run the service
 
 From the open terminal with current working directory still set to `communitydetection`
 run the following command: 
@@ -74,12 +74,12 @@ run the following command:
 java -jar communitydetection-rest-0.7.1-jar-with-dependencies.jar --mode runserver --conf communitydetection.conf
 ```
 
-### Step 6 Test the service
+### Step 7 Test the service
 
 Open a browser and visit: http://localhost:8081/cd/ 
 
 If successful a swagger page should be displayed.
 
-### Step 7 Use service from CDAPS in Cytoscape
+### Step 8 Use service from CDAPS in Cytoscape
 
 Set the **REST Server (app.baseurl)** to `localhost:8081` as described [here](https://cdaps.readthedocs.io/en/stable/Settings.html#the-first-method)
