@@ -1,9 +1,6 @@
 [java]: https://www.oracle.com/java/index.html
 [docker]: https://www.docker.com/
 
-Running Community Detection REST Service locally
-==================================================
-
 The following steps cover running the Community Detection REST Service locally.
 
 DISCLAIMER: 
