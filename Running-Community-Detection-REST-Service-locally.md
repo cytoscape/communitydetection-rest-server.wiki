@@ -34,15 +34,14 @@ cd communitydetection
 
 The Community Detection REST Service Application can be obtained in one of two ways:
 
- 1. From [Releases link on this repository](https://github.com/cytoscape/communitydetection-rest-server/releases), download the the Community Detection REST Service Application jar file. The file is named in this format: `communitydetection-rest-<VERSION>-jar-with-dependencies.jar`
-    to the `communitydetection` directory created in Step 1.
+ 1. Download the [Community Detection REST Service Application jar file by clicking here](https://github.com/cytoscape/communitydetection-rest-server/releases/download/v0.7.1/communitydetection-rest-0.7.1-jar-with-dependencies.jar)
 
 **OR**
 
  2. To build follow [these instructions](https://github.com/cytoscape/communitydetection-rest-server#building-community-detection-rest-service)
     and the jar file it will be located under the `target/` directory upon successful build
 
-Copy the `communitydetection-rest-<VERSION>-jar-with-dependencies.jar` to the `communitydetection` directory.
+**Be** sure to copy the downloaded or built `communitydetection-rest-<VERSION>-jar-with-dependencies.jar` file to the `communitydetection` directory.
 
 ### Step 3 Create main configuration file
 
