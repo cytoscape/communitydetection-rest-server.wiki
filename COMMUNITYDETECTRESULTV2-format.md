@@ -60,7 +60,7 @@ TODO
 **For example:**
 
 ```Bash
-TODO
+6,4,c-c;4,3,c-m\n
 ```
 
 The above **result** says there are two communities `node 6 and node 4` and that `node 4` is a child community of `node 6` and that `node 3` is a member of `node 4` community.
