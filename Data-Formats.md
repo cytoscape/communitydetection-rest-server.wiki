@@ -4,6 +4,8 @@ This page provides links to various predefined data formats used in Community De
 
 [CX](CX-format)
 
+[CARTESIANLAYOUT](CARTESIANLAYOUT-format)
+
 [EDGELIST](EDGELIST-format)
 
 [GENELIST](GENELIST-format)
