@@ -2,6 +2,8 @@ This page provides links to various predefined data formats used in Community De
 
 [COMMUNITYDETECTRESULT](COMMUNITYDETECTRESULT-format)
 
+[COMMUNITYDETECTRESULTV2](COMMUNITYDETECTRESULTV2-format)
+
 [CX](CX-format)
 
 [CARTESIANLAYOUTRESULT](CARTESIANLAYOUTRESULT-format)
