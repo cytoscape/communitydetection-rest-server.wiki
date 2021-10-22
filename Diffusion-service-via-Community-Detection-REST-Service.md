@@ -10,7 +10,7 @@ the behavior of the [heat-diffusion](https://github.com/idekerlab/heat-diffusion
  
      * [Running Community Detection REST Service locally](Running-Community-Detection-REST-Service-locally)
 
-     * [Running Community Detection RESTService on Rocky Linux](Running-Community-Detection-REST-Service-on-Rocky-Linux)
+     * [Running Community Detection REST Service on Rocky Linux](Running-Community-Detection-REST-Service-on-Rocky-Linux)
 
 
 # Step 1 - Build Diffusion [Docker](https://github.com/idekerlab/cddiffusion) container
