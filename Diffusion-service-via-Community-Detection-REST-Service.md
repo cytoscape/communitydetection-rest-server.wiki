@@ -50,5 +50,10 @@ To enable Community Detection REST service to mimic the Diffusion service, there
 
   To check that the diffusion service is working either run this curl command:
 
+  ```
+  curl https://raw.githubusercontent.com/idekerlab/heat-diffusion/master/my_network.cx -o my_network.cx
+  curl -X POST -H "Content-Type: application/json" -d "@my_network.cx" -o "my_network.result.cx" "http://localhost:8180/cd/diffusion/diffusion"
+  ```
+
 
   OR open [Cytoscape](https://cytoscape.org) and add ``diffusion.url`` property to [cytoscape 3](http://manual.cytoscape.org/en/stable/Cytoscape_Preferences.html#managing-properties) preferences with a value set to the service, for example: ``http://localhost:8180/cd/diffusion/diffusion/`` and then open a network, select a couple nodes and run **Tools > Diffuse**
