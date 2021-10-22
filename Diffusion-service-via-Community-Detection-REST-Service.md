@@ -23,4 +23,32 @@ In this step follow [these](https://github.com/idekerlab/cddiffusion#building) i
 
 # Step 2 - Configuration changes
 
+To enable Community Detection REST service to mimic the Diffusion service, there needs to be a small configuration change to ``communitydetection.conf`` and the diffusion algorithm needs to be set in ``communitydetectionalgorithms.json``. This can be done by
+
+ 1. Uncomment or add ``communitydetection.diffusion.algorithm = networkheatdiffusion`` property to ``communitydetection.conf`` file
+    
+ 1. Replace ``communitydetectionalgorithms.json`` file contents of this [file](https://raw.githubusercontent.com/cytoscape/communitydetection-rest-server/master/systemdservice/diffusionalgorithm.json)
+
+
 # Step 3 - Test
+
+  To check the service is looking for diffusion requests visit ``http://localhost:8180/cd/diffusion/diffusion/`` endpoint with a **GET** request and output should be similar to this:
+
+  ``` 
+  {
+  "data": "",
+  "errors": [
+    {
+      "type": "urn:cytoscape:communitydetection:unknown:405"    ,
+      "message": "you must use the POST method with this endpoint"    ,
+      "link": "https://github.com/cytoscape/communitydetection-rest-server"    ,
+      "status": 405
+    }
+  ]
+  }
+  ```
+
+  To check that the diffusion service is working either run this curl command:
+
+
+  OR open [Cytoscape](https://cytoscape.org) and add ``diffusion.url`` property to [cytoscape 3](http://manual.cytoscape.org/en/stable/Cytoscape_Preferences.html#managing-properties) preferences with a value set to the service, for example: ``http://localhost:8180/cd/diffusion/diffusion/`` and then open a network, select a couple nodes and run **Tools > Diffuse**
