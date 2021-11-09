@@ -50,7 +50,7 @@ To enable Community Detection REST service to run layouts, the ``communitydetect
   }
   ```
 
-# Step 4 Run Layout
+# Step 4 - Run Layout
 
 
 To run a [Networkx Spring layout](https://github.com/idekerlab/cdspringlayout) on a small test network invoke the following curl command: 
