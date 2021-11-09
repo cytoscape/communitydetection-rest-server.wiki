@@ -28,11 +28,10 @@ The following containers take [CX](https://home.ndexbio.org/data-model/) as inpu
 
 # Step 2 - Configuration changes
 
-To enable Community Detection REST service to mimic the Diffusion service, there needs to be a small configuration change to ``communitydetection.conf`` and the diffusion algorithm needs to be set in ``communitydetectionalgorithms.json``. This can be done by
+To enable Community Detection REST service to run layouts, the ``communitydetectionalgorithms.json`` must be set to the containers built earlier.
 
- 1. Uncomment or add ``communitydetection.diffusion.algorithm = networkheatdiffusion`` property to ``communitydetection.conf`` file
     
- 1. Replace ``communitydetectionalgorithms.json`` file contents of this [file](https://raw.githubusercontent.com/cytoscape/communitydetection-rest-server/master/systemdservice/diffusionalgorithm.json)
+ 1. Replace ``communitydetectionalgorithms.json`` file with contents of this [file](https://raw.githubusercontent.com/cytoscape/communitydetection-rest-server/master/systemdservice/layoutalgorithms.json)
 
 
 # Step 3 - Test
