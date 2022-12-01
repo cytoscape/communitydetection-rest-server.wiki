@@ -1,5 +1,7 @@
 The **CXMATE_OUTPUT** format is a [JSON](https://json.org) document that contains a network in [CX](CX-format) format:
 
+**NOTE:** For diffusion, attributes are added to the nodes. TODO, need to document this below
+
 ```Text
 {
   "data": [
