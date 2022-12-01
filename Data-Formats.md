@@ -6,6 +6,10 @@ This page provides links to various predefined data formats used in Community De
 
 [CX](CX-format)
 
+[CXMATE_INPUT](CX-format)
+
+[CXMATE_OUTPUT](CXMATE_OUTPUT-format)
+
 [CARTESIANLAYOUTRESULT](CARTESIANLAYOUTRESULT-format)
 
 [EDGELIST](EDGELIST-format)
