@@ -5,7 +5,7 @@ The **COMMUNITYDETECTRESULTV2** format is a JSON output format that puts the ori
   "communityDetectionResult": "SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...",
   "nodeAttributesAsCX2": {
                           "attributeDeclarations": {},
-                          "nodes": [],
+                          "nodes": []
   }
 }
 ```
