@@ -63,7 +63,26 @@ An example json payload of this data to the service:
   "algorithm": "louvain",
   "data": { 
             "column": "",
-            "cx" : CX
-           }
+            "cx" : [
+                    {"numberVerification": [{"longNumber": 281474976710655}]},
+                    {"metaData": [{"name": "nodeAttributes",
+                                   "elementCount": 1,
+                                   "version": "1.0"},
+                                  {"name": "nodes",
+                                   "elementCount": 1,
+                                   "idCounter": 1,
+                                   "version": "1.0",
+                                   "consistencyGroup": 1,
+                                   "properties": []}]},
+                    {"nodes": [{"@id": 0,
+                                "n": "node1",
+                                "r": "node1"}]},
+                    {"nodeAttributes": [{"po": 0,
+                                         "n": "myweightcol",
+                                         "v": "0.5",
+                                         "d": "double"}]},
+                    {"status": [{"error": "", "success": true}]}
+                   ]
+          }
 }
 ```
