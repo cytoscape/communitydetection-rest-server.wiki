@@ -16,4 +16,6 @@ This page provides links to various predefined data formats used in Community De
 
 [GENELIST](GENELIST-format)
 
+[CXWITHCOLUMN](CXWITHCOLUMN)
+
 [MAPPEDTERMJSON](MAPPEDTERMJSON-format)
