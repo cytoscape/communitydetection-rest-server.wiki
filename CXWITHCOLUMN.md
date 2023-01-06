@@ -50,7 +50,7 @@ Example with column set:
            {"nodeAttributes": [{"po": 0,
                                 "n": "myweightcol",
                                 "v": "0.5",
-                                "d": "double"}]}
+                                "d": "double"}]},
            {"status": [{"error": "", "success": true}]}
          ]
 }
