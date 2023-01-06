@@ -35,7 +35,7 @@ Example with column set:
  "column": "",
  "cx" : [
           {"numberVerification": [{"longNumber": 281474976710655}]},
-          {"metaData": [{"nodeAttributes",
+          {"metaData": [{"name": "nodeAttributes",
                          "elementCount": 1,
                          "version": "1.0"},
                         {"name": "nodes",
