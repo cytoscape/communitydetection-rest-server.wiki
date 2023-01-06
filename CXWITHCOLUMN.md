@@ -11,7 +11,7 @@ Example column not set:
 
 ```Bash
 { 
- "column": "",
+ "column": "myweightcol",
  "cx" : [
           {"numberVerification": [{"longNumber": 281474976710655}]},
           {"metaData": [{"name": "nodes",
