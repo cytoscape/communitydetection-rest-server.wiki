@@ -2,7 +2,12 @@ The **CXWITHCOMMUNITYDETECTRESULTV2** format is a JSON format that CX and COMMUN
 
 ```Bash
 { 
- "communityDetectResultV2": COMMUNITYDETECTRESULTV2,
+ "communityDetectResultV2": { 
+                             "communityDetectionResult": "SOURCE1,TARGET1,NODETYPE;SOURCE2,TARGET2,NODETYPE;...",
+                             "nodeAttributesAsCX2": {
+                                                     "attributeDeclarations": {},
+                                                     "nodes": []}
+                            }
  "cx" : CX
 }
 ```
