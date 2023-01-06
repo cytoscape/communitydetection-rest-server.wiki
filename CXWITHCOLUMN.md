@@ -60,7 +60,7 @@ An example json payload of this data to the service:
 
 ```Bash
 {
-  "algorithm": "louvain",
+  "algorithm": "cxtoedgelist",
   "data": { 
             "column": "",
             "cx" : [
