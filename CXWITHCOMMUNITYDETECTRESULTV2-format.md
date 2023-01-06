@@ -41,7 +41,7 @@ An example json payload of this data to the service:
 {
   "algorithm": "cxtoedgelist",
   "data": { 
-            "communityDetectResultV2": "",
+            "communityDetectResultV2": TODO...,
             "cx" : [
                     {"numberVerification": [{"longNumber": 281474976710655}]},
                     {"metaData": [{"name": "nodes",
