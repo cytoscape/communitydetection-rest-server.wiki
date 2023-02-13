@@ -2,7 +2,7 @@ This format is [JSON](http://www.json.org/) with two [JSON Objects](https://www.
 
 * **cx2** contains a network in **[CX2 format](https://cytoscape.org/cx/cx2/specification/2022/12/01/cytoscape-exchange-format-specification-(version-2).html)** 
 
-* **interactionNetwork** contains a single JSON object literal **uuid**
+* **interactionNetwork** contains a single [JSON](http://www.json.org/) string named **uuid**
 
 An example [JSON](http://www.json.org/) payload of this data sent to the service:
 
