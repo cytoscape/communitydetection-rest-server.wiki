@@ -40,7 +40,26 @@ An example [JSON](http://www.json.org/) result of this data:
   "progress":100,
   "wallTime":1365,
   "startTime":1568828290081,
-  "result": {
+  "result": { [{"CXVersion": "2.0", "hasFragments": false },
+              {"metaData": [{"name": "attributeDeclarations", "elementCount": 1},
+                            {"name": "nodes", "elementCount": 1 },
+                            {"name": "networkAttributes","elementCount":1}]},
+              {"attributeDeclarations": [{"nodes": {"represents": {"a": "r", "d": "string"},
+                                                    "name": {"a": "n", "d": "string" },
+                                                    "ndexHierarchy::isRoot":{"d":"boolean"},
+                                                    "ndexHierarchy::memberEdges":{"d":"list_of_long"}},
+                                          "networkAttributes":{"ndexSchema":{"d":"string"},
+                                                               "ndexHierarchy::modelFileCount":{"d":"integer"},
+                                                               "ndexHierarchy::interactionNetworkUUID":{"d":"string"},
+                                                               "ndexHierarchy::interactionNetworkHost":{"d":"string"}}]},
+              {"networkAttributes": [{"ndexSchema":"hierarchy_v0.1",
+                                      "ndexHierarchy::modelFileCount":"2",
+                                      "ndexHierarchy::interactionNetworkUUID":"41b3d77e-c8c4-465b-9aa6-ba2465e2ade5",
+                                      "ndexHierarchy::interactionNetworkHost":"ndexbio.org"}]}
+              {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1",
+                                         "ndexHierarchy::isRoot": "true",
+                                         "ndexHierarchy::memberEdges": ["1","2","5"]}}]},
+              {"status": [{"success": true}]}]
 
            }
 }
