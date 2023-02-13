@@ -1,4 +1,4 @@
-This format is [JSON](http://www.json.org/) with two [JSON Objects](https://www.w3schools.com/js/js_json_objects.asp) named **cx2** and **interactionNetwork** 
+This format is [JSON](http://www.json.org/) with [JSON Object](https://www.w3schools.com/js/js_json_objects.asp) named **interactionNetwork** and a list named **cx2** 
 
 * **cx2** contains a network in **[CX2 format](https://cytoscape.org/cx/cx2/specification/2022/12/01/cytoscape-exchange-format-specification-(version-2).html)** 
 
