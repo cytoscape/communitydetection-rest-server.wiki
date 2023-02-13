@@ -22,58 +22,13 @@ The **[CX2](https://cytoscape.org/cx/cx2/specification/2022/12/01/cytoscape-exch
 Example of CX2 of a network with single node:
 
 ```Json
-[
-  {
-    "CXVersion": "2.0",
-    "hasFragments": false
-  },
-  {
-    "metaData": [
-      {
-        "name": "attributeDeclarations",
-        "elementCount": 1
-      },
-      {
-        "name": "nodes",
-        "elementCount": 1
-      }
-    ]
-  },
-  {
-    "attributeDeclarations": [
-      {
-        "nodes": {
-          "represents": {
-            "a": "r",
-            "d": "string"
-          },
-          "name": {
-            "a": "n",
-            "d": "string"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "nodes": [
-      {
-        "id": 0,
-        "v": {
-          "n": "node1",
-          "r": "node1"
-        }
-      }
-    ]
-  },
-  {
-    "status": [
-      {
-        "success": true
-      }
-    ]
-  }
-]
+[{"CXVersion": "2.0", "hasFragments": false },
+ {"metaData": [{"name": "attributeDeclarations", "elementCount": 1},
+               {"name": "nodes", "elementCount": 1 }]},
+ {"attributeDeclarations": [{"nodes": {"represents": {"a": "r", "d": "string"},
+                                       "name": {"a": "n", "d": "string" }}}]},
+ {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1"}}]},
+ {"status": [{"success": true}]}]
 ```
 
 An example [JSON](http://www.json.org/) payload of this data sent to the service:
