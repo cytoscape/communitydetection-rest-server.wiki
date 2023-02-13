@@ -1,6 +1,6 @@
 This format is [JSON](http://www.json.org/) with two [JSON Objects](https://www.w3schools.com/js/js_json_objects.asp) named **cx2** and **interactionNetwork** 
 
-* **cx2** object contains a network in **[CX2 format](https://cytoscape.org/cx/cx2/specification/2022/12/01/cytoscape-exchange-format-specification-(version-2).html)** 
+* **cx2** contains a network in **[CX2 format](https://cytoscape.org/cx/cx2/specification/2022/12/01/cytoscape-exchange-format-specification-(version-2).html)** 
 
 * **interactionNetwork** contains a single JSON object literal **uuid**
 
