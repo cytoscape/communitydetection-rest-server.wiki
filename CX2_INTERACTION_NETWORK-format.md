@@ -4,6 +4,8 @@ This format is [JSON](http://www.json.org/) with [JSON Object](https://www.w3sch
 
 * **interactionNetwork** contains a single [JSON](http://www.json.org/) string named **uuid**
 
+**WARNING:** This example may contain errors
+
 An example [JSON](http://www.json.org/) payload of this data sent to the service:
 
 ```Json
