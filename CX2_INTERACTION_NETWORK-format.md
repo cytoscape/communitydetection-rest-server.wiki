@@ -19,7 +19,7 @@ An example [JSON](http://www.json.org/) payload of this data sent to the service
                                                  "name": {"a": "n", "d": "string" }}}]},
                      {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1"}}]},
                      {"status": [{"success": true}]}],
-             "interactionNetwork": { "uuid": "604cd18d-7eaa-44df-939e-a0360a59ea58"}
+             "interactionNetworkUUID": { "uuid": "604cd18d-7eaa-44df-939e-a0360a59ea58"}
            }
 }
 ```
@@ -42,7 +42,7 @@ An example [JSON](http://www.json.org/) result of this data:
                                                  "name": {"a": "n", "d": "string" }}}]},
                      {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1"}}]},
                      {"status": [{"success": true}]}],
-             "interactionNetwork": { "uuid": "604cd18d-7eaa-44df-939e-a0360a59ea58"}
+             "interactionNetworkUUID": { "uuid": "604cd18d-7eaa-44df-939e-a0360a59ea58"}
            }
 }
 ```
