@@ -17,12 +17,10 @@
                                                     "ndexHierarchy::memberEdges":{"d":"list_of_long"}},
                                           "networkAttributes":{"ndexSchema":{"d":"string"},
                                                                "ndexHierarchy::modelFileCount":{"d":"integer"},
-                                                               "ndexHierarchy::interactionNetworkUUID":{"d":"string"},
-                                                               "ndexHierarchy::interactionNetworkHost":{"d":"string"}}]},
+                                                               "ndexHierarchy::interactionNetworkUUID":{"d":"string"}]},
               {"networkAttributes": [{"ndexSchema":"hierarchy_v0.1",
                                       "ndexHierarchy::modelFileCount":"2",
-                                      "ndexHierarchy::interactionNetworkUUID":"41b3d77e-c8c4-465b-9aa6-ba2465e2ade5",
-                                      "ndexHierarchy::interactionNetworkHost":"ndexbio.org"}]}
+                                      "ndexHierarchy::interactionNetworkUUID":"41b3d77e-c8c4-465b-9aa6-ba2465e2ade5"]}
               {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1",
                                          "ndexHierarchy::isRoot": "true",
                                          "ndexHierarchy::memberEdges": ["1","2","5"]}}]},
@@ -51,12 +49,10 @@ An example [JSON](http://www.json.org/) result of this data:
                                                     "ndexHierarchy::memberEdges":{"d":"list_of_long"}},
                                           "networkAttributes":{"ndexSchema":{"d":"string"},
                                                                "ndexHierarchy::modelFileCount":{"d":"integer"},
-                                                               "ndexHierarchy::interactionNetworkUUID":{"d":"string"},
-                                                               "ndexHierarchy::interactionNetworkHost":{"d":"string"}}]},
+                                                               "ndexHierarchy::interactionNetworkUUID":{"d":"string"}]},
               {"networkAttributes": [{"ndexSchema":"hierarchy_v0.1",
                                       "ndexHierarchy::modelFileCount":"2",
-                                      "ndexHierarchy::interactionNetworkUUID":"41b3d77e-c8c4-465b-9aa6-ba2465e2ade5",
-                                      "ndexHierarchy::interactionNetworkHost":"ndexbio.org"}]}
+                                      "ndexHierarchy::interactionNetworkUUID":"41b3d77e-c8c4-465b-9aa6-ba2465e2ade5"]}
               {"nodes": [{"id": 0, "v": {"n": "node1", "r": "node1",
                                          "ndexHierarchy::isRoot": "true",
                                          "ndexHierarchy::memberEdges": ["1","2","5"]}}]},
