@@ -46,8 +46,8 @@ SOURCE,TARGET,NODETYPE;\n
 * **TARGET** ID of a node and matches the id from input [EDGELIST](EDGELIST-format)
 * **NODETYPE** Describes how **SOURCE** and **TARGET** relate
   * **X-Y** The first value **X** corresponds to **SOURCE** and **Y** corresponds to **TARGET**
-  * `c` means the node is a community (aka a cluster). If `c` is in **Y** it means that the **TARGET** node is a child community of **SOURCE**
-  * `m` means the node is a member and is only ever set in **Y** and should be read as the **TARGET** is a member of **SOURCE**
+  * `c-c` means the node is a community (aka a cluster) and that the **TARGET** node is a child community of **SOURCE**
+  * `c-m` means the node is a member and the **TARGET** node is a member of **SOURCE**
 
 **For example:**
 
